@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sessions by folder",
+    "description": "While enabled, replaces the sidebar session browser and groups sessions by the working folder each session points to. Folder headers show the folder path, ellipsized when long; expand or collapse a folder, search session titles or paths, start a session in a matching registered workspace, and pin, archive, or unarchive sessions. Turn the plugin off in Plugins to restore the native sidebar browser."
+  }
+}

@@ -1,0 +1,6 @@
+# dsh-session-folders bundle patch: insert the Host half.
+# The Client half is discovered through package.json's `dsh.client` section.
+- insert:
+    - id: session-folders
+      name: "@local/dsh-session-folders"
+      config: {}
